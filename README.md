@@ -16,3 +16,8 @@ a.	app.py - This code sets up a Streamlit web application that interacts with Py
 b.	llm_agent.py - This code configures and initializes Python and SQL agents using the LangChain library for executing tasks related to data processing and querying. It sets up SQL database connections, defines custom instructions for handling queries, and provides functions to create language model agents tailored for specific tasks, such as running Python code or executing SQL queries.
 
 c.	helper.py - This code provides two functions for a Streamlit app: display_code_plots extracts Python code from a text block enclosed in triple backticks, and display_text_with_images displays text interspersed with images, ensuring proper formatting by handling and splitting URLs within the text.
+
+**Model**
+
+●	GPT-4 - GPT-4 is a large multimodal model (accepting text or image inputs and outputting text) that can solve difficult problems with greater accuracy than any of our previous model
+
